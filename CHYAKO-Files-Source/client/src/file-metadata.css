@@ -1,0 +1,57 @@
+.file-key-info {
+  display: block !important;
+  min-width: 0;
+  margin-top: .7rem;
+  border: 1px solid color-mix(in srgb, var(--ring) 35%, var(--border));
+  border-radius: .7rem;
+  background: color-mix(in srgb, var(--secondary) 52%, transparent);
+  padding: .45rem .55rem;
+}
+
+.file-key-heading {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding-bottom: .32rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+}
+
+.file-key-label {
+  display: block;
+  color: var(--ink-soft);
+  font-size: .67rem;
+  font-weight: 800;
+  letter-spacing: .035em;
+  overflow-wrap: anywhere;
+}
+
+.file-key-value {
+  display: flex !important;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: .55rem;
+  margin-top: .45rem;
+}
+
+.file-key-value code {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  color: var(--foreground);
+  font-size: .78rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-key-copy {
+  display: grid;
+  flex: none;
+  width: 1.8rem;
+  height: 1.8rem;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: .52rem;
+  color: var(--foreground);
+}

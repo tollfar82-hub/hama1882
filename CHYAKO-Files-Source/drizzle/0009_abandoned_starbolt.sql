@@ -1,0 +1,1 @@
+ALTER TABLE `siteSettings` ADD `toolbarScale` int DEFAULT 100 NOT NULL;

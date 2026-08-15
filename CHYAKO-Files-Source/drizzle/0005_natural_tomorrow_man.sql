@@ -1,0 +1,1 @@
+ALTER TABLE `hostedFiles` ADD `directDownloadUrl` text;

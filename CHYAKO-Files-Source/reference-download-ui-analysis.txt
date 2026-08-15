@@ -1,0 +1,21 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-7c257718-b566-4b52-bd70-794bad42edf4)
+[8s] Status: Analyzing video content with AI...
+[15s] Status: Analysis completed
+[15s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/video_ScreenRecording_08-13-202616-34-06_1_analysis_20260813_134023.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+After a file is selected for upload on the gofile.io website, a bottom sheet labeled "Uploads" appears over the existing file list. The folder name "ValiK5sr" is displayed with an "UPLOADING" status and a user email address.
+
+The specific file being uploaded is identified as **TikTok AC.ipa** with a total size of **351 MB**. 
+
+During the process, the following data is visible in the upload drawer:
+*   **Transfer Progress:** A blue progress bar advances from 0% to 21% by the end of the video.
+*   **Transfer Speed:** The active speed starts at 0 B/s and quickly climbs, fluctuating between approximately 7.7 MB/s and 12.0 MB/s, with an average speed shown around 10.6 MB/s to 10.9 MB/s.
+*   **Elapsed Time:** The timer starts at 0:00 and reaches 0:07.
+*   **Remaining Time (ETA):** The estimated time remaining starts at 0:44 and decreases to 0:25 as the transfer speed stabilizes.
+
+The visual layout consists of the upload drawer at the bottom of the screen, while the background shows the contents of the "ValiK5sr" folder, which already contains one file named "chyako1882.dylib" (67.2 MB).

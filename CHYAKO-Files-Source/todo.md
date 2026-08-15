@@ -1,0 +1,352 @@
+# Project TODO
+
+- [x] Define the file metadata schema with file name, size, S3 key, cover image key and URL, MIME type, upload date, and download count.
+- [x] Implement S3-backed, owner-only procedures for uploading file binaries and cover images, creating metadata, editing metadata, and deleting file records.
+- [x] Implement public procedures for listing file cards, retrieving a direct download URL, and recording downloads.
+- [x] Build a responsive Kurdish (Sorani) public file gallery with card covers, names, file sizes, share controls, and download controls.
+- [x] Build an owner-only Kurdish (Sorani) management panel for upload, cover assignment, metadata editing, and deletion.
+- [x] Implement active-page download progress with completed percentage, elapsed time, estimated remaining time, and a direct-download fallback for browser-managed downloads.
+- [x] Apply the supplied cinematic video/background direction without copying supplied navigation, typography, or button text.
+- [x] Add a responsive design system with accessible controls, mobile layout, loading states, empty states, and error states.
+- [x] Add Vitest coverage for permissions, metadata operations, file-size formatting, and download behavior utilities.
+- [x] Verify the app in desktop and mobile layouts, review logs, save a checkpoint, and provide the project source.
+- [x] Simplify the public interface so that only essential labels and file information remain visible.
+- [x] Extend the owner-only upload workflow and metadata to distinguish general files, images, and videos.
+- [x] Render image and video uploads in polished media cards with appropriate previews alongside downloadable files.
+- [x] Add a persistent dark/light appearance control with accessible Kurdish labels.
+- [x] Add responsive Kurdish search that filters public media and file cards by name and file type.
+- [x] Add Vitest coverage for media type detection, search matching, and the new presentation utilities.
+- [x] Recheck desktop and mobile views, save a refined checkpoint, and deliver the update.
+- [x] Add a narrow-screen overflow guard for the refined gallery and confirm the responsive layout at desktop and mobile widths.
+- [x] Save and deliver a checkpoint containing the refined media, search, and appearance update.
+- [x] Review the supplied recording and confirm the selected top-corner animation origin.
+- [x] Add a polished cyber-style animated visual that emerges from the selected top-corner control and moves across the site.
+- [x] Respect reduced-motion preferences and preserve responsive, non-blocking interactions.
+- [x] Verify the cyber animation on desktop and mobile, then save and deliver the refinement.
+- [x] Anchor the cyber signal’s launch position to the actual selected top-corner control and re-verify its responsive motion path.
+- [x] Save and deliver a checkpoint containing the corrected cyber animation refinement.
+- [x] Integrate the user-supplied lion logo code as the motion mascot after it is received.
+- [x] Make the lion mascot emerge, travel around interactive file and download controls, and return to its origin.
+- [x] Extend the cyber particle effect to appropriate site-wide pointer interactions without disrupting controls.
+- [x] Add an optional, restrained interaction sound with a user-facing mute preference.
+- [x] Verify the mascot and interaction effects at desktop and mobile widths, then save and deliver the refinement.
+- [x] Replace the top-corner letter mark with the lion image mark and ensure the mascot travels visibly above the gallery controls without blocking them.
+- [x] Document and retain the original lion mascot asset as the appropriate replacement for the supplied third-party iframe reference.
+- [x] Anchor the lion route to measured gallery, search, filter, and file/download DOM targets before returning it to the lion logo origin.
+- [x] Save and deliver a checkpoint containing the completed lion-mascot refinement.
+- [x] Identify and eliminate duplicate React keys in the public file-card rendering path.
+- [x] Add regression coverage for duplicate file identifiers and verify the public page renders without React key warnings.
+- [x] Save and deliver the duplicate-key fix.
+- [x] Add accessible drag-and-drop zones for owner file and cover-image uploads.
+- [x] Remove the roaming lion mascot and replace it with the user-supplied static lion logo.
+- [x] Make the cyber animation launch only from the point clicked anywhere in the website, not from the logo.
+- [x] Replace the interrupted click sound with a short, smooth, complete sound that respects mute preference.
+- [x] Add regression tests and verify desktop/mobile presentation, upload controls, click effects, and sound behavior.
+- [x] Save and deliver the upload, logo, animation, and sound refinement.
+- [x] Run the final production validation and strengthen click-sound regression coverage before the release checkpoint.
+- [x] Generate short original cyber, cinematic, and gentle Kurdish-inspired interaction music samples for user selection.
+- [x] Integrate the user-supplied video audio as an optional website interaction sound.
+- [x] Inspect the user-supplied media reference and extract its intended audio for website use if appropriate.
+- [x] Make repeated site clicks produce a smooth evolving cyber effect instead of separate abrupt effects.
+- [x] Defer multipart uploads above 5 GB at the owner’s request; retain direct browser-to-storage uploads up to 5 GB.
+- [x] Keep large file downloads on direct storage URLs and avoid buffering large files in the browser application.
+- [x] Add transfer and interaction regression tests, verify production behavior, and save the large-file refinement.
+- [x] Confirm and preserve direct browser-to-storage uploads up to the supported 5 GB single-upload limit.
+- [x] Extend file metadata with an owner-authored note and migration support.
+- [x] Add owner controls to create and edit a custom note for each published file.
+- [x] Display each file’s note and a full localized publication timestamp including date, hour, minute, and second to visitors.
+- [x] Add regression coverage, verify public/admin layouts, and save the 5 GB transfer and metadata refinement.
+- [x] Replace click-loop audio with short piano-like notes that vary naturally across consecutive clicks.
+- [x] Add a visible ten-second press-and-hold gesture that triggers the full cyber effect and prevents accidental activation.
+- [x] Add gesture and audio regression tests, verify desktop/mobile behavior, and save the refinement.
+- [x] Reserve the full fourth-stage cyber effect exclusively for a successful ten-second hold; keep normal clicks below the full activation level.
+- [x] Save and deliver the finalized piano-note and hold-gesture refinement.
+- [x] Remove the synthesized piano-note click sound and restore the user-supplied music reference for click interactions.
+- [x] Make repeated clicks replay responsive short segments of the supplied music without overlapping noise or truncation artifacts.
+- [x] Verify mute behavior, ten-second hold behavior, and responsive presentation before saving the audio correction.
+- [x] Add focused regression coverage for bounded consecutive user-music cue queuing and mute queue clearing.
+- [x] Re-verify the corrected click audio, mute control, and ten-second hold behavior at desktop and mobile sizes before release.
+- [x] Add and validate a testable interaction state flow for queued user-music playback, mute clearing, and exclusive full hold completion.
+- [x] Extract and test the interaction-stage state flow to prove normal clicks never activate stage four and only a completed hold does.
+- [x] Make click-triggered user music continue from the prior segment rather than restarting at the beginning.
+- [x] Shorten the hold duration from ten seconds to five seconds and make full cyber activation reliable at completion.
+- [x] Add regression tests, verify interaction feedback, and save the continuous-music and five-second hold correction.
+- [x] Re-verify the continuous click music and five-second hold feedback on desktop and mobile.
+- [x] Save and deliver a checkpoint for the continuous music progression and reliable five-second hold activation correction.
+- [x] Verify that the CHYAKO FILES eyebrow label has been removed without affecting the gallery heading layout.
+- [x] Save and deliver a checkpoint containing the approved eyebrow-label removal.
+- [x] Review the signed-in owner recording and identify why the management control is not visible.
+- [x] Correct owner access or navigation so the owner can reach file uploads after signing in.
+- [x] Add regression coverage, verify the owner upload route, and save the owner-access correction.
+- [x] Review the supplied preview-warning screenshot and recording to identify why the site is not recognized as live or why owner access still fails.
+- [x] Correct the affected public publication or owner-upload access flow without weakening owner-only protections.
+- [x] Add a clear Kurdish success notification when a file finishes publishing successfully.
+- [x] Verify the corrected workflow and save a checkpoint for the publication, access, and success-notification update.
+- [x] Inspect the new upload-stall report and identify why small files still stop at twenty-eight percent.
+- [x] Correct the upload transport so selected files can complete publishing reliably.
+- [x] Add live upload percentage, speed, and estimated remaining-time feedback in Kurdish.
+- [x] Verify the corrected upload flow and deliver the correct published-site link.
+- [x] Review the latest owner recording and identify the exact failed ownership or upload authorization check.
+- [x] Correct owner recognition so the verified owner can enter management and upload files without technical workarounds.
+- [x] Verify the owner completes the upload flow and save the confirmed authorization correction.
+- [x] Reduce oversized mobile file cards while preserving clear covers and download controls.
+- [x] Replace the mixed-language publication timestamp with a clear professional Sorani date and time.
+- [x] Verify the mobile card and date refinement, then save and deliver the update.
+- [x] Review the supplied reference recording and identify its desired file-size, duration, and transfer-detail presentation.
+- [x] Further compact the mobile file card while preserving a clear cover, title, and download controls.
+- [x] Add owner-managed explanatory preview videos that visitors can watch alongside each downloadable file.
+- [x] Refine file selection and download progress details to clearly show size, elapsed time, speed, and remaining time in Kurdish.
+- [x] Test the metadata migration, owner workflow, visitor preview, and responsive presentation before saving the update.
+- [x] Review the reported eighty-four-percent multi-file upload stall and collect the transfer failure evidence.
+- [x] Correct the upload transport so a file and explanatory preview video finish reliably without stalling.
+- [x] Verify real multi-file publishing, document the result, and save the upload-stall correction.
+- [x] Review the current direct-upload path and explain or reduce avoidable transfer overhead.
+- [x] Replace the collapsed preview-video control with an immediately visible playable video preview.
+- [x] Replace the oversized bottom download panel with a compact dismissible top progress status and a completion notification.
+- [x] Test responsive preview playback and transfer feedback, then save and deliver the refinement.
+- [x] Review Safari download reporting limits and identify the best available top-status behavior.
+- [x] Make mobile file cards compact in a two-column grid without hiding key download controls.
+- [x] Add clear sequential Kurdish file numbers to every public card.
+- [x] Improve app-managed top download progress and clarify when Safari owns the native transfer indicator.
+- [x] Test the numbered compact grid and transfer feedback, then save and deliver the update.
+- [x] Remove mandatory cover-image requirements so owners may publish a file alone or add optional cover and preview media.
+- [x] Support independent concurrent downloads without replacing existing transfer status or causing crashes.
+- [x] Add a persisted English language option alongside Sorani across public and owner workflows.
+- [x] Provide preview-video play, pause, mute, fullscreen, and seek controls with accessible labels.
+- [x] Test optional uploads, multi-download behavior, language switching, and video controls before saving the update.
+- [x] Add focused regression coverage for concurrent download routing while an app-managed transfer is already active.
+- [x] Complete English translation of remaining public and owner labels, helpers, errors, and transfer feedback.
+- [x] Verify persisted language switching and preview-video controls, then document the result before saving the release.
+- [x] Translate remaining hardcoded public and owner states, placeholders, confirmations, errors, accessibility labels, and top transfer-status text.
+- [x] Make transfer durations and feedback language-aware and cover English transfer helpers with regression tests.
+- [x] Package and deliver the complete CHYAKO Files source code with the owner and public links.
+- [x] Superseded at the owner’s request by the separate private workspace: investigate and restore the verified owner’s mobile access to the protected upload workspace without relaxing public protections.
+- [x] Superseded at the owner’s request: verify the real owner re-authenticates on mobile and reaches the upload workspace while non-owners remain blocked.
+- [x] Review the renewed mobile recording, identify its exact authentication/session failure, and implement a secure owner-access correction.
+- [x] Preserve the one-time OAuth nonce while using Safari-compatible first-party callback cookie attributes, then test owner and non-owner behavior.
+- [x] Add regression coverage for valid and invalid OAuth nonce-state callback validation before mobile deployment.
+- [x] Analyze the renewed Safari and Google Chrome failure recording and replace the failing mobile OAuth recovery path without weakening owner-only access.
+- [x] Superseded at the owner’s request: add a secure code-based owner recovery path with bearer-session fallback for mobile browsers that cannot retain OAuth cookies.
+- [x] Add a clearly labeled direct-download control next to each public file’s standard download action, including IPA packages.
+- [x] Superseded at the owner’s request: verify on mobile that the configured recovery code opens the actual owner upload workspace through bearer-session fallback.
+- [x] Superseded at the owner’s request: confirm the bearer session authorizes protected owner upload and file-management actions while callers without the recovery code remain blocked.
+- [x] Superseded at the owner’s request: analyze the supplied recovery-code failure recording and correct the exact mobile rejection or session-persistence defect.
+- [x] Remove the owner management entry from the public gallery and provide a separate owner-only workspace path.
+- [x] Store an optional owner-supplied direct IPA/download URL per file and render it beside the public download action.
+- [x] Remove the recovery-code endpoint and form from the public-facing management path, retaining the separate private owner workspace only.
+- [x] Add regression coverage proving custom direct IPA URLs take precedence while files without one retain the storage-backed direct route.
+- [x] Create an unguessable direct private link that opens the owner upload workspace without an email, password, or OAuth prompt.
+- [x] Verify the private link authorizes file management while ordinary public and guessed routes remain denied.
+- [x] Correct mobile private-link token propagation so the direct owner URL opens management without a login prompt.
+- [x] Verify query-backed private-link authorization for both management APIs and streamed owner uploads while invalid tokens remain denied.
+- [x] Add upload-proxy regression coverage for valid, invalid, and missing private-link query tokens.
+- [x] Suppress client-side OAuth/email redirects whenever a valid direct private owner link is active.
+- [x] Verify the direct private link opens the upload workspace on mobile without any login prompt.
+- [x] Fix the direct private workspace file-publishing flow that currently returns permission error 10002.
+- [x] Verify a real private-link publication succeeds while invalid private links remain rejected.
+- [x] Force private owner links to use the authenticated same-origin streaming upload route instead of direct storage URLs that return error 10002.
+- [x] Replace the still-failing private workspace storage boundary that returns error 10002 with a tested direct publication pipeline.
+- [x] Make private owner upload preparation generate storage keys locally instead of requesting presigned storage uploads that return error 10002.
+- [x] Reproduce an end-to-end private-link upload and metadata publication locally before requesting another owner retry.
+- [x] Replace production-missing private-link environment authorization with a tested route-token fallback and verify the live prepare-upload API succeeds.
+- [x] Replace the still-rejected production private-link path with a dedicated unguessable upload-and-publication API outside the unavailable authorization layer.
+- [x] Accept valid iOS itms-services manifest links alongside HTTPS direct-download URLs in the private owner publication form.
+- [x] Change the public direct-download button label to “دابەزاندن iPA” and verify it renders correctly.
+- [x] Make the top download control cancel an active managed transfer and show complete file, size, progress, speed, elapsed, and remaining-time details.
+- [x] Collapse preview-video players behind a clickable “زانیاری ڤیدیۆ” control until a visitor asks to view the video.
+- [x] Fix the mobile video-information trigger so a tap reliably opens the preview player.
+- [x] Add an explicit labeled cancel-download button that stops an active managed transfer.
+- [x] Prevent an expanded preview video from resizing or disrupting neighboring mobile file cards.
+- [x] Make the preview video itself tap-to-play and make its fullscreen control work with iPhone-native video fullscreen.
+- [x] Add visitor-controlled gallery layout choices beside search: vertical list and 2-, 3-, and 4-column responsive grids with smooth transitions.
+- [x] Add a localized public gallery sort control for newest-first and oldest-first file discovery.
+- [x] Package the complete CHYAKO Files project source after verifying the sort refinement.
+- [x] Diagnose and repair the 55-percent stall for multi-gigabyte owner uploads while retaining reliable progress feedback.
+- [x] Replace single-request multi-gigabyte uploads with a recovery-aware direct upload workflow that detects stalled requests, retries safely, and serializes mobile transfers.
+- [x] Superseded by the Google Drive publishing workflow: stop timeout-induced interruption of multi-gigabyte website byte uploads by avoiding website byte uploads for large files.
+- [x] Superseded by the Google Drive publishing workflow: avoid the immediate Safari direct-storage failure by publishing large files as public Drive links.
+- [x] Add a Google Drive link-based file publication option so large files can be published without website byte uploads.
+- [x] Fix Google Drive publication validation so owners can clearly enter file size in either MB or GB on mobile.
+- [x] Make Google Drive-backed public downloads use a browser-native direct-download URL instead of opening the Google Drive app.
+- [x] Package and deliver the complete current CHYAKO Files source code as a clean downloadable archive.
+- [x] Integrate the private Backblaze B2 bucket for direct browser uploads and public downloads while retaining Google Drive as a fallback.
+- [x] Add owner-side in-place editing for published files without requiring deletion and republication.
+- [x] Add optional per-file key information with a one-tap copy control for visitors.
+- [x] Improve the throughput and resilience of large B2 uploads with a browser-direct B2 flow up to the 5 GB product limit.
+- [x] Add safe owner-controlled website appearance and content customization controls.
+- [x] Recreate the supplied recording's finger-driven motion pattern without disrupting existing public interactions.
+- [x] Replace the current long-press text-selection behavior with a three-second no-selection visual effect.
+- [x] Compact mobile file cards so names, sizes, actions, and previews fit cleanly without excessive height.
+- [x] Add owner-side replacement of the original binary file without deleting its published card.
+- [x] Allow owner content and appearance fields to be cleared or left blank without validation blockers.
+- [x] Reconfirm the direct B2 upload path for fast large-file uploads after the mobile interaction repairs.
+- [x] Tune direct B2 upload behavior for the highest stable mobile throughput without reducing upload reliability.
+- [x] Remove the requested public CHYAKO heading text and verify the visual edit.
+- [x] Remove the duplicated public CHYAKO display while retaining a single owner-controlled brand label in the header.
+- [x] Add dark/light appearance control to the private owner workspace.
+- [x] Expand private owner website controls with practical background, card, and public-layout customization options.
+- [x] Rebalance compact mobile file cards and their download actions for cleaner two-column presentation.
+- [x] Add a bounded private-owner visual editor for page width, card size, spacing, border radius, and background appearance.
+- [x] Add owner-configurable touch glow color, strength, spread, and activation duration for public cards and surrounding space.
+- [x] Persist and apply the visual-editor settings safely across mobile and desktop public layouts.
+- [x] Diagnose the reported slow owner upload and make direct B2 routing and real-time throughput status explicit in the private workspace.
+- [x] Add an explicit owner upload cancel-and-remove control that aborts the active transfer and clears the unfinished publication state.
+- [x] Stabilize public card positions when preview videos expand so adjacent cards do not jump or collapse.
+- [x] Ensure the public header scrolls naturally with content and never obstructs gallery files.
+- [x] Add continuously animated moving colors around public card borders, controlled by owner glow settings.
+- [x] Reorganize the private owner workspace for easier daily use on mobile.
+- [x] Add an explicit unsaved design preview mode with apply, reset, and save controls.
+- [x] Prevent download action labels from overlapping in narrow multi-column public cards.
+- [x] Keep cover media fully clipped inside public mobile card bounds.
+- [x] Keep the public header compactly visible while visitors scroll without covering content.
+- [x] Add an owner visual-editor control for the public search and category-filter panel scale.
+- [x] Verify and preserve accessible public search and category filters for finding files.
+- [x] Prevent all public card grids from creating horizontal overflow on mobile screens.
+- [x] Expand visual-editor slider ranges and add additional public layout controls.
+- [x] Remove the white click flare while retaining the green hold animation.
+- [x] Reduce the hold gesture duration from three seconds to two seconds.
+- [x] Add owner-controlled custom background media or CSS configuration for public and private areas.
+- [x] Show clear in-site download status, including the browser-managed download limitation where live byte progress is unavailable.
+- [x] Keep card frames and action buttons legible on touch devices even when the browser is zoomed out to a desktop-like viewport.
+- [x] Add an unsaved background preview in the owner settings panel.
+- [x] Add persisted background opacity and blur controls that improve public text readability.
+- [x] Keep every element of 4-column gallery cards contained and legible on mobile screens.
+- [x] Add a top-level quick navigation list for owner workspace sections.
+- [x] Add a background-control reset button for default opacity and blur values.
+- [x] Add an animated indeterminate progress indicator to browser-managed download status.
+- [x] Render all file details and action buttons inside 4-column gallery cards without overflow.
+- [x] Replace owner workspace scrolling shortcuts with an in-place glass tab workspace.
+- [x] Keep cover media, file badges, counters, and glow effects clipped within every card in desktop-like gallery layouts.
+- [x] Add a tabbed advanced Live Editor for text, header, cards, gallery, buttons, colors, and background controls.
+- [x] Provide an unsaved full-page live preview for the advanced editor before saving changes.
+- [x] Restore the complete Live Editor controls in the Website and Background owner tabs.
+- [x] Expose the Advanced Live Editor and live preview directly inside the Website owner tab.
+- [x] Replace blank Live Editor sections with a direct selectable visual website preview and contextual editing controls.
+- [x] Keep Publish, Files, Website, and Background tabs unchanged while adding a separate direct visual editing tab.
+- [x] Restore visible Direct Editor text-and-color controls.
+- [x] Allow owners to set an optional expiration time for a published file.
+- [x] Hide expired files from the public gallery while retaining them in the private owner workspace.
+- [x] Supersede scheduled expiration processing with the chosen query-time automatic hiding method.
+- [x] Add an opt-in public notification center for file publications and expirations.
+- [x] Show each active file's expiration date and remaining time directly on its public card.
+- [x] Clear the notification unread dot when the notification panel is opened or its items are read.
+- [x] Show an app-style notification-permission prompt to first-time visitors, with enable and dismiss choices.
+- [x] Add a persistent Web Push subscription foundation for visitors who explicitly enable browser notifications.
+- [x] Send real browser notifications for newly published files and files that expire, including after visitors leave the website when browser support permits.
+- [x] Add regression tests and responsive verification for expiration labels and notification state.
+- [x] Make file download actions work reliably from the iOS Add-to-Home-Screen web app.
+- [x] Add minute and second units to the owner file-expiration picker.
+- [x] Add regression tests and mobile verification for iOS download routing and second-level expiration calculations.
+- [x] Detect and clearly explain Backblaze bandwidth or transaction-cap download failures.
+- [x] Present an actionable download fallback when B2 rejects a file request.
+- [x] Add regression coverage for B2-cap failure detection and mobile error presentation.
+- [x] Verify live Backblaze B2 authorization, bucket access, and a real signed download after the cap reset.
+- [x] Repair any remaining B2 download configuration issue revealed by the live verification.
+- [x] Re-run download regression tests and publish the verified storage state.
+- [x] Securely replace the restricted Backblaze B2 application key when the owner supplies a new key.
+- [x] Verify the new B2 key has the required Hamaranya bucket permissions and test a real upload/download round trip.
+- [x] Design multi-account storage failover so independent Backblaze accounts can back each other up after a download cap is reached.
+- [x] Add a safe owner-managed storage connection model before collecting any additional storage credentials.
+- [x] Preserve downloads for files already stored under the original B2 account after the primary pool switch.
+- [x] Add pool-aware B2 object keys so future storage pools can be selected without ambiguity.
+- [x] Switch the website to the first verified independent B2 storage pool as its primary storage.
+- [x] Verify direct upload, CORS preflight, and a real visitor download from the selected primary B2 storage.
+- [x] Make expiration time prominent and readable on every public file card.
+- [x] Restore reliable public cover-image and preview-video loading for files stored in the original and new B2 pools.
+- [x] Include file name, useful summary, timing, and direct-download guidance in publication and expiration notifications.
+- [x] Add regression tests and mobile verification for media routing, expiration display, and notification text.
+- [x] Fix the mobile publish-form validation error when an owner sets an expiration in seconds or minutes.
+- [x] Preserve optional cover-image and preview-video metadata when mobile publishing is retried.
+- [x] Add regression tests for a mobile-style publish payload with second-level expiration.
+- [x] Inspect the live private-owner publish API response to identify the exact rejected field.
+- [x] Fix the root validation failure for the mobile publish form and surface a specific owner-facing error when needed.
+- [x] Verify a complete publish with a primary file, cover, preview video, and a 20-second expiration.
+- [x] Trace the owner publish request through database persistence and public gallery visibility.
+- [x] Fix the cause of successfully uploaded files not appearing in the public website.
+- [x] Add an end-to-end regression test for publish persistence and public listing visibility.
+- [x] Verify the repaired owner publish flow on the mobile workspace and public gallery.
+- [x] Audit server health, TypeScript, build output, automated tests, and runtime logs across the project.
+- [x] Audit file publication, B2 storage, database persistence, expiration, and public gallery API paths.
+- [x] Audit public and owner interfaces at mobile and desktop viewports for functional regressions.
+- [x] Fix any confirmed defects found during the complete audit and add focused regression coverage.
+- [x] Preserve the exact prepared B2 object key when an owner upload falls back to the server upload proxy.
+- [x] Prevent rejected preview-video playback promises from creating browser-console errors.
+- [x] Keep the public gallery listing resilient when a cover or preview B2 authorization request is temporarily unavailable.
+- [x] Add an owner-only B2 health check that reports authorization, configured pool, and a safe round-trip result without exposing credentials.
+- [x] Add persistent owner-visible upload history for successful publications, failures, timestamps, and useful error messages.
+- [x] Add a private workspace tab for storage status and upload history with localized mobile-friendly controls.
+- [x] Re-audit B2, publication, history recording, public gallery, and mobile behavior after implementation.
+- [x] Perform a cautious second full audit of server, B2, database, API, publication, downloads, gallery, owner workspace, and responsive UI.
+- [x] Fix only verified defects and remove only verified unused project code or content.
+- [x] Re-run end-to-end checks, automated tests, build, runtime logs, and mobile/desktop visual review after the audit.
+- [x] Add an owner history filter that switches between all activity and only failed B2/upload events.
+- [x] Verify the history error filter and empty state on mobile and desktop.
+- [x] Measure B2 health, database readiness, public/owner API response times, and file redirect latency.
+- [x] Inspect public gallery and owner workspace performance on mobile and confirm no current runtime or network errors.
+- [x] Fix only verified performance or functional defects, then repeat build and automated regression tests.
+- [x] Cache reusable B2 account and short-lived download-authorization data to reduce verified slow download-redirect latency.
+- [x] Reuse the safe B2 account cache when preparing direct upload targets to reduce repeated upload-start authorization requests.
+- [x] Repair Google Drive downloads in the iOS Add-to-Home-Screen app by using a reliable Safari handoff instead of an embedded blank download page.
+- [x] Replace stalled or simulated download progress with truthful stream-based percentage, remaining-time, and download-speed information when the browser exposes it.
+- [x] Redesign the public search, category, layout, and sort toolbar as a clear responsive control group.
+- [x] Increase the controlled glass transparency of the private owner workspace without reducing readability.
+- [x] Verify iOS/PWA download paths, native Safari behavior, download status, and redesigned desktop/mobile layouts.
+- [x] Keep Google Drive downloads inside the website with an owner-safe streaming proxy when the source permits it, including real progress and speed.
+- [x] Add per-file owner control for showing the IPA download action, the direct-download action, or both.
+- [x] Keep the physical public layout stable when switching Kurdish and English interface text.
+- [x] Prevent one published file from producing duplicate visitor notifications in browser push and in-site UI.
+- [x] Add optional owner-written labels for key information and file-expiration information, and show them clearly on public cards.
+- [x] Verify the new download, button, language, notification, label, iOS, and responsive behaviors end to end.
+- [x] Ensure the optional direct-download button uses its owner-supplied link while the IPA button continues to use the website-managed file route.
+- [x] Perform a final cautious audit of all code, migrations, APIs, B2/Google Drive transfers, download actions, language, notifications, iOS/PWA, and responsive views.
+- [x] Fix and test any confirmed defect found before asking the owner to test the website.
+- [x] Forward HTTP Range headers through the Google Drive streaming proxy so large downloads can resume safely on mobile devices.
+- [x] Repair the failing Google Drive download flow shown in the owner video and verify the actual source response path.
+- [x] Detect Google Drive file size automatically from the shared file URL so the owner does not enter it manually.
+- [x] Separate key labels and values clearly in the public card so visitors can distinguish the explanation from the copyable key.
+- [x] Verify Google Drive download, automatic size lookup, key presentation, and iOS/mobile behavior end to end.
+- [x] Diagnose the reported 404 response from the public Google Drive download route: the checked records had expired, while the active public card returned HTTP 206 with a one-byte Range probe and the expected attachment headers.
+- [x] Diagnose and repair the mobile download failure shown in the latest owner recording for the selected public file by preflighting Google Drive before system download and preventing the provider's quota HTML page from being saved as an IPA.
+- [x] Redesign the public key-information card so its label is visually independent from the copyable key value on narrow mobile cards.
+- [x] Diagnose the latest iOS Add-to-Home-Screen Google Drive download recording and implement the strongest feasible in-site download path for large files: the public API now explicitly flags Google Drive records so iOS/PWA runs a same-origin quota preflight before invoking the system downloader, preventing the 2 KB provider HTML page from being saved as an IPA. A real binary download still requires Google Drive to lift its quota or a replacement source to be published.
+- [x] Verify a fresh public Google Drive copy of the PUBG IPA, replace the affected link, and confirm the 3.7 GB binary source redirects through the website route to Google’s attachment URL for a native large-file transfer, without the production server acting as an unreliable multi-gigabyte proxy.
+- [x] Replace the published Google Drive proxy path for large files with a direct binary attachment URL on the public card, because the production gateway returns 502 for multi-gigabyte same-origin transfers while one-byte Range requests succeed.
+- [x] Analyze the latest iOS Add-to-Home-Screen recording and repair the remaining Google Drive download behavior shown there.
+- [x] Compare the successful Safari download recording against the Add-to-Home-Screen route and make the in-app button follow the same working download behavior by opening the original Google Drive preview URL in Safari from an explicit in-app handoff card.
+- [x] Analyze the latest in-site download recording and restore a working download action from the public CHYAKO Files page itself by navigating large Google Drive downloads to the same original Drive preview URL that Safari successfully downloads.
+- [x] Analyze the latest owner recording and give a definitive feasibility answer for the Google Drive download issue.
+- [x] Permanently delete the B2 binary, cover image, and preview video when the owner deletes its corresponding file card.
+- [x] Restore a one-tap private-owner control that copies each file’s public page link for sharing.
+- [x] Add per-file and global owner-controlled options for showing a public Copy link button on visitor file cards.
+- [x] Repair the Copy link visibility controls so the owner can clearly choose per-file or all-files behavior and the chosen public action appears reliably.
+- [x] Fix the missing public-card Copy icon beside the Download action when the owner enables either per-file or global Copy link visibility.
+- [x] Connect the owner’s two additional Backblaze B2 storage pools with isolated credentials, safe CORS configuration, and non-sensitive pool status.
+- [x] Add a private owner dashboard that reports real B2 storage usage and object counts for every configured pool, with a clear note that B2 does not expose a fixed bucket-capacity value.
+- [x] Validate each configured B2 pool without exposing credentials, verify mobile presentation, and publish the updated owner workspace.
+- [x] Add owner controls to select the active B2 pool and configure per-pool warning thresholds.
+- [x] Route new B2 uploads through the selected pool and automatically retry the next ready pool after a verified B2 limit or availability failure.
+- [x] Show actionable per-pool warning alerts and safe automatic-failover status in the private owner workspace.
+- [x] Add an owner-only B2 object browser with permanent per-object deletion and explicit confirmation.
+- [x] Verify pool switching, automatic fallback, warning display, object deletion, and mobile UI before publishing.
+- [x] Add a protected Select all / Delete selected workflow for B2 objects with clear permanent-deletion confirmation.
+- [x] Add B2 object pagination, file-type filtering, and compact grouped mobile navigation to avoid an excessively long manager list.
+- [x] Verify batch deletion safeguards, per-page selection behavior, mobile layout, automated tests, and release the update.
+- [x] Diagnose the Add-to-Home-Screen download recording and make truthful visible progress, percentage, speed, and remaining-time feedback appear whenever the browser exposes transfer bytes.
+- [x] Audit and improve the private-owner upload path so it keeps the fastest safe direct-to-B2 route with clear real transfer metrics.
+- [x] Extend the per-item action mode so owners can choose IPA, direct download, both, or media-view-only for uploaded files, images, and videos.
+- [x] Verify PWA/mobile feedback, owner upload behavior, media action modes, regression tests, and publish the correction.
+- [x] Diagnose the reported regression where public downloads no longer start from the website or Add-to-Home-Screen app, using the latest owner recording.
+- [x] Restore the verified working public download route without simulated transfer feedback or blocking media-mode logic, including the owner-provided direct IPA fallback when B2 capacity is unavailable.
+- [x] Verify B2 and Google Drive download starts from mobile/PWA, add regression coverage, and publish the repair.
+- [x] Analyze the latest recording where every public download is blocked in Safari and Add-to-Home-Screen.
+- [x] Restore the simple previously working public download behavior and remove any new routing guard that blocks a valid visitor action.
+- [x] Verify a B2 file, a direct IPA link, and Google Drive from mobile/PWA before publishing the repair.
+- [x] Make the Add-to-Home-Screen download banner prominently identify the active file and display real percentage, transferred size, speed, and remaining time whenever iOS exposes byte progress.
+- [x] Add a clear persistent system-owned download state with an indeterminate filled rail when iOS takes over a large transfer and does not expose progress bytes.
+- [x] Verify the refined mobile banner without modifying the repaired download routing, run regression tests, and publish the visual-only update.
+- [x] Resize and align only the public-card Copy link button so it stays compact beside the download actions without distorting the card at mobile or desktop widths.
+- [x] Verify the real iOS Add-to-Home-Screen limits for large system-managed download progress, background continuation, and download-complete notifications without fabricating status.
+- [x] Implement only the supported, truthful large-download progress and completion-notification behavior without changing the verified download route.
+- [x] Test the supported iOS/PWA behavior and clearly document any iPhone system-download capability that cannot be observed by the website.
+- [x] Perform a cautious end-to-end audit of public downloads, B2/Google Drive routing, owner uploads, API health, notifications, mobile layouts, and runtime logs; fix only verified defects.
+- [x] Package the complete CHYAKO Files source code, private owner workspace, configuration, and documentation as a clean downloadable archive without secrets or generated dependencies.

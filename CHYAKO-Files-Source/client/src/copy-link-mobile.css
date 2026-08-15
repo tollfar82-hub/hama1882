@@ -1,0 +1,41 @@
+/* The Copy action must remain visible beside Download on touch devices. */
+@media (max-width: 639px) {
+  .card-action-row:has(.icon-action) {
+    grid-template-columns: minmax(0, 1fr) 1.85rem;
+  }
+
+  .card-action-row:has(.icon-action) .action-button,
+  .card-action-row:has(.icon-action) .direct-download-button {
+    grid-column: 1;
+  }
+
+  .card-action-row:has(.icon-action) .icon-action {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    width: 1.85rem;
+    height: 1.85rem;
+    justify-self: stretch;
+    align-self: start;
+    border-color: color-mix(in srgb, var(--ring) 58%, var(--border));
+    background: color-mix(in srgb, var(--surface-strong) 82%, transparent);
+  }
+}
+
+@media (pointer: coarse) {
+  .card-action-row:has(.icon-action) {
+    grid-template-columns: minmax(0, 1fr) 2.15rem;
+  }
+
+  .card-action-row:has(.icon-action) .icon-action {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    width: 2.15rem;
+    height: 2.15rem;
+    justify-self: stretch;
+    align-self: start;
+    border-color: color-mix(in srgb, var(--ring) 58%, var(--border));
+    background: color-mix(in srgb, var(--surface-strong) 82%, transparent);
+  }
+}

@@ -1,0 +1,3 @@
+.owner-tab-stage[data-owner-tab="history"] .owner-tab-panel:not(.owner-tab-history) {
+  display: none;
+}

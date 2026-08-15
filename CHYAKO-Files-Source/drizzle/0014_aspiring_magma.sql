@@ -1,0 +1,1 @@
+ALTER TABLE `siteSettings` ADD `expirationNotificationScheduleTaskUid` varchar(65);

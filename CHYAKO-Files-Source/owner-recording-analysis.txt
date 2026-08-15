@@ -1,0 +1,19 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-9a0eeb3d-54de-4c2d-b031-3129d228df22)
+[8s] Status: Analyzing video content with AI...
+[15s] Status: Analysis completed
+[15s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/video_ScreenRecording_08-13-202614-48-59_1_analysis_20260813_115047.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+دوای پشکنینی ڤیدیۆکە، ئەمانەی خوارەوە تێبینی دەکرێن:
+
+١. **دوای چوونەژوورەوە:** سکرینەکە دەگەڕێتەوە بۆ هەمان لاپەڕەی سەرەتا کە نووسراوە "فایلەکان" و لە ناوەڕاستدا دەڵێت "هێشتا هیچ فایلێک نییە".
+
+٢. **دوگمەی بەڕێوەبردن یان بارکردن (Upload):** هیچ دوگمەیەکی ئاشکرا بۆ بارکردنی فایل (وەک نیشانەی + یان وشەی 'بارکردن') یان بەشی بەڕێوەبردن لەسەر سکرینەکە نابینرێت. تەنها گەڕان و فلتەرەکانی (هەموو، فایل، وێنە، ڤیدیۆ) دیارن.
+
+٣. **کێشە یان ڕێگرییەکان:**
+   - سەرەڕای ئەوەی پڕۆسەی چوونەژوورەوە (Login) ئەنجام دەدرێت، بەڵام لە کۆتایی ڤیدیۆکەدا (چرکەی ٠٠:٠٦) هێشتا لە گۆشەی سەرەوەی لای چەپ دوگمەی "چوونەژوورەوە" دەبینرێت، ئەمە ڕەنگە ئاماژە بێت بۆ ئەوەی کە یان چوونەژوورەوەکە سەرکەوتوو نەبووە یان سیستەمەکە ڕووکارەکەی نەگۆڕیوە بۆ دۆخی "چووەتەژوورەوە".
+   - هیچ پەیامێکی هەڵە (Error Message) دەرناکەوێت، بەڵام نەبوونی دوگمەی بارکردن ڕێگرە لەوەی بەکارهێنەر بتوانێت فایل زیاد بکات.
