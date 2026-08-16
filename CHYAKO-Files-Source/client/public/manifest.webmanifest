@@ -1,12 +1,8 @@
 {
-  "name": "CHYAKO Files",
-  "short_name": "CHYAKO",
+  "name": "Files",
+  "short_name": "Files",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#071018",
-  "theme_color": "#071018",
-  "icons": [
-    { "src": "/manus-storage/chyako-static-header-logo_459806be.webp", "sizes": "192x192", "type": "image/webp" },
-    { "src": "/manus-storage/chyako-static-header-logo_459806be.webp", "sizes": "512x512", "type": "image/webp" }
-  ]
+  "theme_color": "#071018"
 }
